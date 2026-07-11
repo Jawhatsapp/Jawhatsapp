@@ -109,30 +109,24 @@ I enjoy creating useful tools, exploring new technologies, and sharing technical
 
 ---
 
-<p align="center">
+## 🌐 Connect With Me
 
-<a href="https://t.me/+Uw6_PiVEGFw5Yzk0">
-<img src="https://skillicons.dev/icons?i=telegram" height="55"/>
-</a>
+<p align="left">
+  <a href="https://t.me/+Uw6_PiVEGFw5Yzk0" target="_blank">
+    <img src="https://skillicons.dev/icons?i=telegram" height="50" alt="Telegram"/>
+  </a>
 
-&nbsp;&nbsp;&nbsp;
+  <a href="https://youtube.com/@2-ir5xd?si=yKnTPAg0XWKYfDyW" target="_blank">
+    <img src="https://cdn.simpleicons.org/youtube/FF0000" height="50" alt="YouTube"/>
+  </a>
 
-<a href="https://youtube.com/@2-ir5xd?si=yKnTPAg0XWKYfDyW">
-<img src="https://cdn.simpleicons.org/youtube/FF0000" height="55"/>
-</a>
+  <a href="https://www.instagram.com/jalal_addin77?utm_source=qr&igsh=MXhwMzA4ZDVjY3Mxdw==" target="_blank">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" height="50" alt="Instagram"/>
+  </a>
 
-&nbsp;&nbsp;&nbsp;
-
-<a href="https://www.instagram.com/jalal_addin77">
-<img src="https://cdn.simpleicons.org/instagram/E4405F" height="55"/>
-</a>
-
-&nbsp;&nbsp;&nbsp;
-
-<a href="https://api.whatsapp.com/send?phone=967717622071">
-<img src="https://cdn.simpleicons.org/whatsapp/25D366" height="55"/>
-</a>
-
+  <a href="https://api.whatsapp.com/send?phone=967717622071" target="_blank">
+    <img src="https://cdn.simpleicons.org/whatsapp/25D366" height="50" alt="WhatsApp"/>
+  </a>
 </p>
 
 ---
