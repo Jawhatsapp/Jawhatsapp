@@ -1,70 +1,130 @@
-# Hey 👋, I'm Jalal Alahdal
+# Hey 👋, I'm Jalal Alahdal!
 
-### 🚀 Android App Developer | Tech Content Creator | IT Student
+<a href="https://t.me/+Uw6_PiVEGFw5Yzk0" target="_blank">
+  <img align="left" alt="Telegram" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" height="20"/>
+</a>
 
-I'm **Jalal Alahdal**, the developer of **Alzaeem Apps (واتساب الزعيم)** and a technology content creator.
+<a href="https://youtube.com/@2-ir5xd?si=yKnTPAg0XWKYfDyW" target="_blank">
+  <img align="left" alt="YouTube" src="https://cdn.simpleicons.org/youtube/FF0000" height="20"/>
+</a>
 
-I build Android applications, solve application issues, and share tutorials with thousands of users through YouTube, Telegram, and WhatsApp communities.
+<a href="https://www.instagram.com/jalal_addin77?utm_source=qr&igsh=MXhwMzA4ZDVjY3Mxdw==" target="_blank">
+  <img align="left" alt="Instagram" src="https://cdn.simpleicons.org/instagram/E4405F" height="20"/>
+</a>
 
-I enjoy creating useful tools, learning new technologies, and helping people solve technical problems.
+<a href="https://api.whatsapp.com/send?phone=+967717622071" target="_blank">
+  <img alt="WhatsApp" src="https://cdn.simpleicons.org/whatsapp/25D366" height="20"/>
+</a>
 
 ---
 
-<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif"/>
+I am **Jalal Alahdal**, the developer of **Alzaeem Apps (واتساب الزعيم)**, an Android App Developer, and a Technology Content Creator.
 
-## 👨‍💻 About Me
+I build Android applications, maintain WhatsApp mods, solve Android application issues, and help thousands of users through YouTube, Telegram, and WhatsApp communities.
+
+I enjoy creating useful tools, exploring new technologies, and sharing technical knowledge with everyone.
+
+<br/>
+<br/>
+
+<img align="right" alt="GIF" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" width="360px"/>
+
+## 🧐 More About Me
 
 - 📱 Developer of **Alzaeem Apps**
-- 🎥 Tech Content Creator on YouTube
-- 💬 Managing Telegram & WhatsApp communities
-- 🛠️ Android Apps & Mobile Solutions
-- 🔥 Passionate about Open Source
+- 🎥 Tech Content Creator on **YouTube**
+- 💬 Owner of Telegram & WhatsApp communities
+- 🛠️ Specialized in Android Applications
+- 🚀 Passionate about Open Source
 - 🎓 Information Technology Student
-- 🌱 Currently learning Android Development & Cybersecurity
-- ⚡ Love solving technical problems
+- 🌱 Currently learning Flutter & Cybersecurity
+- 💻 Love building useful mobile applications
+- 🔧 Helping users solve Android issues
+- 📫 Feel free to contact me anytime
+
+<br>
+
+## 🔨 Languages and Tools
+
+<a href="https://developer.android.com/" target="_blank">
+<img align="left" src="https://skillicons.dev/icons?i=android" height="45"/>
+</a>
+
+<a href="https://flutter.dev/" target="_blank">
+<img align="left" src="https://skillicons.dev/icons?i=flutter" height="45"/>
+</a>
+
+<a href="https://dart.dev/" target="_blank">
+<img align="left" src="https://skillicons.dev/icons?i=dart" height="45"/>
+</a>
+
+<a href="https://isocpp.org/" target="_blank">
+<img align="left" src="https://skillicons.dev/icons?i=cpp" height="45"/>
+</a>
+
+<a href="https://www.python.org/" target="_blank">
+<img align="left" src="https://skillicons.dev/icons?i=python" height="45"/>
+</a>
+
+<a href="https://firebase.google.com/" target="_blank">
+<img align="left" src="https://skillicons.dev/icons?i=firebase" height="45"/>
+</a>
+
+<a href="https://git-scm.com/" target="_blank">
+<img align="left" src="https://skillicons.dev/icons?i=git" height="45"/>
+</a>
+
+<a href="https://github.com/" target="_blank">
+<img align="left" src="https://skillicons.dev/icons?i=github" height="45"/>
+</a>
+
+<a href="https://www.linux.org/" target="_blank">
+<img align="left" src="https://skillicons.dev/icons?i=linux" height="45"/>
+</a>
+
+<a href="https://code.visualstudio.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=vscode" height="45"/>
+</a>
+
+<br>
 
 ---
 
-## 🛠 Languages & Tools
+## 📊 Github Stats
 
-<p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
 
-<img src="https://skillicons.dev/icons?i=android,java,kotlin,cpp,python,flutter,dart,firebase,git,github,vscode,linux,bash" />
-
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
 
 ---
 
-## 📺 What I Do
+## 🚀 What I Do
 
 - 📱 Android App Development
-- 🛠️ App Maintenance & Updates
-- 🎥 Technical Tutorials
-- 🧩 Solving Android Problems
-- 💬 Supporting Users
-- 🔒 Mobile Security Awareness
+- 🛠️ WhatsApp Mods Development
+- 🎥 Technical Content Creation
+- 🔧 Android Troubleshooting
+- 💬 Community Support
+- 🚀 Open Source Projects
 
 ---
 
-## 📊 GitHub Stats
+## 🌐 Connect With Me
 
-![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+📢 **Telegram**
+https://t.me/+Uw6_PiVEGFw5Yzk0
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight)
+▶️ **YouTube**
+https://youtube.com/@2-ir5xd?si=yKnTPAg0XWKYfDyW
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+📸 **Instagram**
+https://www.instagram.com/jalal_addin77?utm_source=qr&igsh=MXhwMzA4ZDVjY3Mxdw==
 
----
-
-## 🌍 Connect With Me
-
-- 📺 YouTube
-- 💬 Telegram
-- 📱 WhatsApp Channel
-- 💻 GitHub
+💬 **WhatsApp**
+https://api.whatsapp.com/send?phone=+967717622071
 
 ---
 
 ### 💙 Thanks for visiting my profile!
 
-> "Building useful apps and helping people through technology."
+> **Building useful apps and helping people through technology.**
