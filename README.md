@@ -111,17 +111,23 @@ I enjoy creating useful tools, exploring new technologies, and sharing technical
 
 ## 🌐 Connect With Me
 
-📢 **Telegram**
-https://t.me/+Uw6_PiVEGFw5Yzk0
+<p align="left">
+  <a href="https://t.me/+Uw6_PiVEGFw5Yzk0" target="_blank">
+    <img src="https://skillicons.dev/icons?i=telegram" height="50" alt="Telegram"/>
+  </a>
 
-▶️ **YouTube**
-https://youtube.com/@2-ir5xd?si=yKnTPAg0XWKYfDyW
+  <a href="https://youtube.com/@2-ir5xd?si=yKnTPAg0XWKYfDyW" target="_blank">
+    <img src="https://cdn.simpleicons.org/youtube/FF0000" height="50" alt="YouTube"/>
+  </a>
 
-📸 **Instagram**
-https://www.instagram.com/jalal_addin77?utm_source=qr&igsh=MXhwMzA4ZDVjY3Mxdw==
+  <a href="https://www.instagram.com/jalal_addin77?utm_source=qr&igsh=MXhwMzA4ZDVjY3Mxdw==" target="_blank">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" height="50" alt="Instagram"/>
+  </a>
 
-💬 **WhatsApp**
-https://api.whatsapp.com/send?phone=+967717622071
+  <a href="https://api.whatsapp.com/send?phone=967717622071" target="_blank">
+    <img src="https://cdn.simpleicons.org/whatsapp/25D366" height="50" alt="WhatsApp"/>
+  </a>
+</p>
 
 ---
 
